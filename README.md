@@ -55,6 +55,7 @@ Before you begin, ensure you have the following installed:
 
 4. **Open the app:**
    - **On mobile**: Scan the QR code with Expo Go app (make sure Expo Go is updated to latest version)
+     - **iOS Tip**: If Expo Go doesn't show the scan option, use your iPhone's Camera app to scan the QR code - it will open in Expo Go automatically
    - **On web**: Press `w` in the terminal
    - **On Android emulator**: Press `a` in the terminal
    - **On iOS simulator** (macOS only): Press `i` in the terminal
@@ -98,6 +99,7 @@ npm run start:tunnel
   1. Ensure your phone and computer are on the **same Wi-Fi network**
   2. Open Expo Go app (make sure it's updated to latest version)
   3. Scan the QR code shown in the terminal
+     - **iOS Tip**: If Expo Go doesn't show the scan option or doesn't detect the app, use your iPhone's Camera app directly to scan the QR code - it will automatically open in Expo Go
 - **Emulator/Simulator**: Press `a` for Android or `i` for iOS in the terminal
 
 - **Web Browser**: Press `w` in the terminal
@@ -160,7 +162,7 @@ The app uses React's built-in `useState` hook for local component state manageme
 - **Expo (~54.0.0)**: Framework and platform for React Native development
   - Purpose: Simplifies React Native development with pre-configured tools and APIs
   - Note: Updated to SDK 54 for compatibility with latest Expo Go app and security fixes
-- **expo-status-bar (~2.0.0)**: Status bar component for Expo
+- **expo-status-bar (~3.0.8)**: Status bar component for Expo
   - Purpose: Provides consistent status bar styling across platforms
 
 ## Code Quality
@@ -252,7 +254,13 @@ While not part of the current requirements, potential future enhancements could 
    - These are warnings, not errors - the app will still work
 
 7. **Port 8081 already in use**
+
    - **Solution**: Either stop the other process or use a different port (Expo will prompt you)
+
+8. **iOS: Expo Go doesn't show scan option or doesn't detect the app**
+   - **Solution**: Use your iPhone's Camera app directly to scan the QR code
+   - The Camera app will automatically detect the QR code and offer to open it in Expo Go
+   - This is often more reliable than using the built-in scanner in Expo Go
 
 ### Getting Help
 
